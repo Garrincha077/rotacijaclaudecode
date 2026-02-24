@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rotacija Sektora & Industrija</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" integrity="sha384-OLBgp1GsljhM2TJ+sbHjaiH9txEUvgdDTAzHv2P24donTt6/529l+9Ua0vFImLlb" crossorigin="anonymous"></script>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -51,7 +51,7 @@
     z-index: 100;
   }
   .logo {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 18px;
     font-weight: 700;
     color: var(--amber);
@@ -63,7 +63,7 @@
   .logo span { color: var(--text-dim); font-size: 11px; font-weight: 300; letter-spacing: 1px; }
   .header-right { display:flex; align-items:center; gap:16px; }
   .header-time {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     color: var(--text-dim);
   }
@@ -80,7 +80,7 @@
     background: none;
     border: none;
     color: var(--text-dim);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 11px;
     font-weight: 600;
     padding: 6px 14px;
@@ -165,14 +165,14 @@
     color: var(--text-dim);
     text-transform: uppercase;
     margin-bottom: 6px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
   }
   input[type="date"], input[type="text"], input[type="number"], input[type="password"], select, textarea {
     background: var(--bg3);
     border: 1px solid var(--border);
     border-radius: 4px;
     color: var(--text-bright);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
     padding: 8px 12px;
     width: 100%;
@@ -190,7 +190,7 @@
     margin-bottom: 20px;
   }
   .grid-header {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 10px;
     color: var(--text-dim);
     text-align: center;
@@ -222,7 +222,7 @@
     transform: translateY(-50%);
     color: var(--text-dim);
     font-size: 11px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     pointer-events: none;
   }
   .sector-row { display: contents; }
@@ -242,7 +242,7 @@
     border-radius: 4px;
   }
   .ind-chip {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 10px;
     padding: 4px 10px;
     border-radius: 3px;
@@ -285,7 +285,7 @@
   table {
     width: 100%;
     border-collapse: collapse;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
   }
   th {
@@ -351,7 +351,7 @@
     letter-spacing: 1px;
     font-weight: 600;
     margin-left: 8px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
   }
 
   /* ─── CHARTS ─── */
@@ -377,7 +377,7 @@
   }
   .history-item:hover { border-color: var(--amber); }
   .history-date {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
     color: var(--amber);
   }
@@ -398,7 +398,7 @@
     text-align: center;
   }
   .stat-value {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 28px;
     font-weight: 700;
     color: var(--amber);
@@ -421,7 +421,7 @@
     border-left: 3px solid var(--green);
     padding: 14px 20px;
     border-radius: 6px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
     color: var(--text-bright);
     z-index: 1000;
@@ -444,7 +444,7 @@
     background: var(--bg3);
     border: 1px solid var(--border);
     color: var(--text-dim);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 11px;
     padding: 5px 14px;
     border-radius: 3px;
@@ -461,7 +461,7 @@
     margin-bottom: 16px;
   }
   .hm-header {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 10px;
     color: var(--text-dim);
     padding: 6px;
@@ -481,7 +481,7 @@
     border-radius: 3px;
     padding: 8px 4px;
     text-align: center;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     font-weight: 600;
     transition: opacity 0.2s;
@@ -540,7 +540,7 @@
     background: transparent;
     color: var(--text-dim);
     font-size: 12px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     padding: 4px 12px;
   }
   .ai-msg-ai strong { color: var(--amber); }
@@ -548,7 +548,7 @@
     background: var(--bg);
     padding: 1px 5px;
     border-radius: 3px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     color: var(--cyan);
   }
@@ -558,7 +558,7 @@
     border-radius: 4px;
     overflow-x: auto;
     margin: 8px 0;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     color: var(--text);
   }
@@ -581,7 +581,7 @@
     background: var(--bg4);
     border: 1px solid var(--border);
     color: var(--text-dim);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 10px;
     padding: 5px 12px;
     border-radius: 3px;
@@ -609,7 +609,7 @@
     margin-bottom: 10px;
   }
   .api-card-name {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     font-weight: 600;
     color: var(--text-bright);
@@ -618,7 +618,7 @@
     font-size: 10px;
     padding: 2px 8px;
     border-radius: 3px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
   }
   .api-status.ok { background: var(--green-dim); color: var(--green); }
   .api-status.no { background: var(--red-dim); color: var(--red); }
@@ -664,7 +664,7 @@
     margin-top: 10px;
   }
   .wizard-status {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     color: var(--blue);
     margin-top: 8px;
@@ -674,7 +674,7 @@
     text-align: center;
     padding: 40px;
     color: var(--text-dim);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
   }
 
@@ -698,7 +698,7 @@
   .text-amber { color: var(--amber); }
   .finviz-link { color: inherit; text-decoration: underline dotted rgba(148,163,184,0.7); text-underline-offset: 2px; }
   .finviz-link:hover { color: var(--cyan); }
-  .mono { font-family: 'JetBrains Mono', monospace; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace; }
   /* ─── CYCLE DETECTOR ─── */
   .cd-header-bar {
     display: flex;
@@ -713,7 +713,7 @@
   }
   .cd-header-bar .form-group { display:flex; flex-direction:column; gap:4px; }
   .cd-status {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 11px;
     color: var(--text-dim);
     display:flex; align-items:center; gap:6px;
@@ -754,21 +754,21 @@
     letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--text-dim);
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     margin-bottom: 8px;
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
   .cd-macro-value {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 24px;
     font-weight: 700;
     color: var(--text-bright);
     margin-bottom: 4px;
   }
   .cd-macro-trend {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     display: flex;
     align-items: center;
@@ -777,7 +777,7 @@
   }
   .cd-sparkline { width: 100%; height: 40px; }
   .cd-phase-badge {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 9px;
     letter-spacing: 1px;
     padding: 3px 8px;
@@ -800,7 +800,7 @@
     grid-template-columns: 90px 1fr 60px;
     align-items: center;
     gap: 10px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
   }
   .cd-sector-bar .bar-track {
@@ -849,7 +849,7 @@
     margin-bottom: 8px;
   }
   .cd-big-phase-name {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 22px;
     font-weight: 700;
     margin-bottom: 6px;
@@ -868,7 +868,7 @@
     transition: width 0.6s ease;
   }
   .cd-direction-tag {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 11px;
     color: var(--text-dim);
   }
@@ -889,7 +889,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 13px;
     font-weight: 700;
     padding: 8px 16px;
@@ -921,7 +921,7 @@
     border: 1px solid var(--border);
     border-radius: 4px;
     margin-bottom: 6px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
     font-size: 12px;
     cursor: pointer;
     transition: border-color 0.2s;
@@ -1806,6 +1806,13 @@ const ALL_INDUSTRIJE = [
   'Waste Management'
 ];
 
+// Period naming convention (Croatian — keys are serialized in localStorage, do NOT rename):
+// tjedno    = Weekly    (Tjedan = Week)
+// miesecno  = Monthly   (Mjesec = Month, 'ie' is legacy spelling)
+// tromj     = Quarterly  (Tromjesečno = Three-monthly)
+// polugod   = Semi-annual (Polugodišnje = Half-yearly)
+// godisnje  = Annual     (Godišnje = Yearly)
+// ytd       = Year-to-date
 const PERIODI = [
   { key: 'tjedno',    label: 'Tjedno' },
   { key: 'miesecno',  label: 'Mjes.' },
@@ -1820,6 +1827,42 @@ const STORAGE_KEYS = {
   industrije: 'indRotacija_v1'
 };
 
+// Storage abstraction — centralizes JSON parse/stringify and error handling
+const Storage = {
+  get(key, fallback = []) {
+    try { return JSON.parse(localStorage.getItem(key)) || fallback; }
+    catch(e) { console.warn(`Storage.get(${key}) parse error:`, e.message); return fallback; }
+  },
+  set(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); }
+    catch(e) { console.warn(`Storage.set(${key}) failed:`, e.message); showToast('localStorage pun!', true); }
+  },
+  getRaw(key) { return localStorage.getItem(key); },
+  setRaw(key, value) {
+    try { localStorage.setItem(key, value); }
+    catch(e) { console.warn(`Storage.setRaw(${key}) failed:`, e.message); }
+  },
+  remove(key) { localStorage.removeItem(key); }
+};
+
+// Named constants for values used across the application
+const CONFIG = {
+  FRED_DIRECT_TIMEOUT_MS: 6000,
+  FRED_PROXY_TIMEOUT_MS: 8000,
+  AI_CALL_TIMEOUT_MS: 60000,
+  AI_TEMPERATURE: 0.3,
+  AI_MAX_TOKENS: 4096,
+  MAX_PERCENT_VALUE: 500,
+  FRED_CACHE_TTL_MS: 4 * 3600000,  // 4 hours
+  MAX_CHAT_HISTORY: 10,
+  CYCLE_HISTORY_LIMIT: 10,
+  FRED_OBSERVATION_LIMIT: 24,
+  LABEL_MAX_LENGTH: 120,
+  TOAST_DISPLAY_MS: 3000,
+  BATCH_RATE_LIMIT_MS: 1500,
+  HISTORY_PAGE_SIZE: 20
+};
+
 const AI_PROVIDERS = {
   groq: {
     name: 'Groq',
@@ -1831,7 +1874,7 @@ const AI_PROVIDERS = {
       { id: 'meta-llama/llama-4-scout-17b-16e-instruct', label: 'Llama 4 Scout', vision: true }
     ],
     buildHeaders: key => ({ 'Content-Type': 'application/json', 'Authorization': `Bearer ${key}` }),
-    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: 0.3, max_tokens: 4096 })
+    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: CONFIG.AI_TEMPERATURE, max_tokens: CONFIG.AI_MAX_TOKENS })
   },
   gemini: {
     name: 'Google Gemini',
@@ -1859,7 +1902,7 @@ const AI_PROVIDERS = {
       'HTTP-Referer': 'https://rotacijanew.local',
       'X-Title': 'RotacijaNew'
     }),
-    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: 0.3, max_tokens: 4096 })
+    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: CONFIG.AI_TEMPERATURE, max_tokens: CONFIG.AI_MAX_TOKENS })
   },
   mistral: {
     name: 'Mistral AI',
@@ -1871,7 +1914,7 @@ const AI_PROVIDERS = {
       { id: 'pixtral-12b-2409', label: 'Pixtral 12B (Vision)', vision: true }
     ],
     buildHeaders: key => ({ 'Content-Type': 'application/json', 'Authorization': `Bearer ${key}` }),
-    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: 0.3, max_tokens: 4096 })
+    buildBody: (model, msgs) => ({ model, messages: msgs, temperature: CONFIG.AI_TEMPERATURE, max_tokens: CONFIG.AI_MAX_TOKENS })
   }
 };
 
@@ -1898,12 +1941,19 @@ function getItems() {
 function getStorageKey() {
   return STORAGE_KEYS[currentMode];
 }
+let _dataCache = null;
+let _dataCacheKey = null;
 function getData() {
-  try { return JSON.parse(localStorage.getItem(getStorageKey())) || []; }
-  catch(e) { return []; }
+  const key = getStorageKey();
+  if (_dataCache && _dataCacheKey === key) return _dataCache;
+  _dataCache = Storage.get(key, []);
+  _dataCacheKey = key;
+  return _dataCache;
 }
+function invalidateDataCache() { _dataCache = null; _dataCacheKey = null; }
 function saveData(d) {
-  localStorage.setItem(getStorageKey(), JSON.stringify(d));
+  Storage.set(getStorageKey(), d);
+  invalidateDataCache();
 }
 function sanitize(s) {
   return s.replace(/[^a-zA-Z0-9]/g, '');
@@ -1938,7 +1988,24 @@ function getFinvizUrl(name, explicitType = null) {
 function finvizLink(name, explicitType = null) {
   const safeName = String(name || '');
   const url = getFinvizUrl(safeName, explicitType);
-  return `<a class="finviz-link" href="${url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="Otvori u Finviz-u (novi prozor)">${safeName}</a>`;
+  return `<a class="finviz-link" href="${url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="Otvori u Finviz-u (novi prozor)">${escHtml(safeName)}</a>`;
+}
+// Resize base64 image to limit memory usage (for AI vision API calls)
+function resizeImage(dataUrl, maxWidth = 1600) {
+  return new Promise(resolve => {
+    const img = new Image();
+    img.onload = () => {
+      if (img.width <= maxWidth) { resolve(dataUrl); return; }
+      const canvas = document.createElement('canvas');
+      const ratio = maxWidth / img.width;
+      canvas.width = maxWidth;
+      canvas.height = Math.round(img.height * ratio);
+      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+      resolve(canvas.toDataURL('image/jpeg', 0.85));
+    };
+    img.onerror = () => resolve(dataUrl); // fallback to original on error
+    img.src = dataUrl;
+  });
 }
 function pct(v) {
   if (v === null || v === undefined) return '–';
@@ -1956,6 +2023,16 @@ function avg(arr) {
 function csvEscape(value) {
   const raw = value === null || value === undefined ? '' : String(value);
   return `"${raw.replace(/"/g, '""')}"`;
+}
+// Retrieve API key for a provider from localStorage
+function getApiKey(providerKey) {
+  return localStorage.getItem(AI_PROVIDERS[providerKey]?.keyName) || '';
+}
+// HTML escape utility — prevents XSS when inserting untrusted strings into innerHTML
+function escHtml(s) {
+  const d = document.createElement('div');
+  d.textContent = String(s ?? '');
+  return d.innerHTML;
 }
 function getAllItemsFromDataset(dataset) {
   const names = new Set();
@@ -2169,6 +2246,9 @@ function selectAllIndustries() {
 // INIT
 // ═══════════════════════════════════════════════════════
 function init() {
+  if (typeof Chart === 'undefined') {
+    console.warn('Chart.js nije učitan — grafovi neće raditi. Provjeri internet vezu.');
+  }
   document.getElementById('inputDate').value = new Date().toISOString().split('T')[0];
   buildIndustryPicker();
   buildSectorGrid();
@@ -2251,6 +2331,7 @@ function saveEntry() {
   const rawLabel = document.getElementById('inputLabel').value;
   const label = normalizeLabel(rawLabel);
   if (!date) { showToast('Odaberi datum!', true); return; }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { showToast('Neispravan format datuma (YYYY-MM-DD)', true); return; }
   const items = getItems();
   if (items.length === 0) { showToast('Nema stavki za unos', true); return; }
 
@@ -2293,7 +2374,7 @@ function clearForm() {
 }
 
 function normalizeLabel(value) {
-  return String(value ?? '').replace(/\s+/g, ' ').trim().slice(0, 120);
+  return String(value ?? '').replace(/\s+/g, ' ').trim().slice(0, CONFIG.LABEL_MAX_LENGTH);
 }
 
 async function pasteFromClipboard() {
@@ -2316,7 +2397,7 @@ async function pasteFromClipboard() {
     if (!item) { skipped++; return; }
 
     const nums = line.match(/[-+]?\d+(?:[.,]\d+)?%?/g) || [];
-    const parsed = nums.map(n => parseFloat(n.replace('%','').replace(',','.'))).filter(v => Number.isFinite(v) && Math.abs(v) <= 500);
+    const parsed = nums.map(n => parseFloat(n.replace('%','').replace(',','.'))).filter(v => Number.isFinite(v) && Math.abs(v) <= CONFIG.MAX_PERCENT_VALUE);
     if (parsed.length < PERIODI.length) { skipped++; return; }
     const values = parsed.slice(-PERIODI.length);
 
@@ -3259,24 +3340,36 @@ function renderYoY() {
 // ═══════════════════════════════════════════════════════
 // HISTORY
 // ═══════════════════════════════════════════════════════
+let historyShowAll = false;
 function renderHistory() {
   const data = getData();
   const list = document.getElementById('historyList');
   if (data.length === 0) { list.innerHTML = '<div class="empty-state">Nema unosa</div>'; return; }
   list.innerHTML = '';
-  [...data].reverse().forEach(e => {
+  const reversed = [...data].reverse();
+  const limit = historyShowAll ? reversed.length : CONFIG.HISTORY_PAGE_SIZE;
+  const shown = reversed.slice(0, limit);
+  shown.forEach(e => {
     const item = document.createElement('div');
     item.className = 'history-item';
     item.onclick = () => loadEntry(e.id);
     const sCount = Object.keys(e.sektori || {}).length;
     item.innerHTML = `
-      <div><div class="history-date">${e.datum}</div><div class="history-label">${e.label} <span class="text-dim mono" style="font-size:11px">(${sCount} stavki)</span></div></div>
+      <div><div class="history-date">${escHtml(e.datum)}</div><div class="history-label">${escHtml(e.label)} <span class="text-dim mono" style="font-size:11px">(${sCount} stavki)</span></div></div>
       <div style="display:flex;gap:8px;align-items:center">
         <button class="btn btn-secondary btn-sm" onclick="event.stopPropagation();loadEntry(${e.id})">Uredi</button>
         <button class="btn btn-danger btn-sm" onclick="event.stopPropagation();deleteEntry(${e.id})">Briši</button>
       </div>`;
     list.appendChild(item);
   });
+  if (!historyShowAll && reversed.length > CONFIG.HISTORY_PAGE_SIZE) {
+    const btn = document.createElement('button');
+    btn.className = 'btn btn-secondary';
+    btn.style.cssText = 'width:100%;margin-top:8px';
+    btn.textContent = `Prikaži sve (${reversed.length})`;
+    btn.onclick = () => { historyShowAll = true; renderHistory(); };
+    list.appendChild(btn);
+  }
 }
 
 function loadEntry(id) {
@@ -3435,8 +3528,8 @@ function handleImport(event) {
 
       // New unified format
       if (imported.sektori && imported.industrije) {
-        if (imported.sektori.length) localStorage.setItem(STORAGE_KEYS.sektori, JSON.stringify(imported.sektori));
-        if (imported.industrije.length) localStorage.setItem(STORAGE_KEYS.industrije, JSON.stringify(imported.industrije));
+        if (imported.sektori.length) { localStorage.setItem(STORAGE_KEYS.sektori, JSON.stringify(imported.sektori)); invalidateDataCache(); }
+        if (imported.industrije.length) { localStorage.setItem(STORAGE_KEYS.industrije, JSON.stringify(imported.industrije)); invalidateDataCache(); }
         if (imported.activeIndustries) {
           activeIndustries = imported.activeIndustries;
           localStorage.setItem('activeIndustries', JSON.stringify(activeIndustries));
@@ -3510,8 +3603,8 @@ function handleWizardFile(event) {
   const file = event.target.files?.[0];
   if (!file) return;
   const reader = new FileReader();
-  reader.onload = e => {
-    wizardImageDataUrl = e.target.result;
+  reader.onload = async e => {
+    wizardImageDataUrl = await resizeImage(e.target.result);
     wizardBatchImages = [wizardImageDataUrl];
     renderWizardPreview();
     document.getElementById('wizardBatchThumbs').innerHTML = '';
@@ -3538,16 +3631,31 @@ function handleWizardFiles(event) {
 
   files.forEach((file, idx) => {
     const reader = new FileReader();
-    reader.onload = e => {
-      wizardBatchImages[idx] = e.target.result;
+    reader.onload = async e => {
+      wizardBatchImages[idx] = await resizeImage(e.target.result);
       loaded++;
       if (loaded === files.length) {
-        // Show first as main preview
+        // Filter out failed reads
+        wizardBatchImages = wizardBatchImages.filter(Boolean);
+        if (wizardBatchImages.length === 0) { setWizardStatus('Nijedna slika nije uspješno učitana', true); return; }
         wizardImageDataUrl = wizardBatchImages[0];
         renderWizardPreview();
         renderBatchThumbs();
         document.getElementById('batchWizardBtn').style.display = 'inline-block';
-        setWizardStatus(`${files.length} screenshotova učitano. Spreman za batch OCR.`);
+        setWizardStatus(`${wizardBatchImages.length} screenshotova učitano. Spreman za batch OCR.`);
+      }
+    };
+    reader.onerror = () => {
+      console.warn(`Failed to read file: ${file.name}`);
+      loaded++;
+      if (loaded === files.length) {
+        wizardBatchImages = wizardBatchImages.filter(Boolean);
+        if (wizardBatchImages.length === 0) { setWizardStatus('Nijedna slika nije uspješno učitana', true); return; }
+        wizardImageDataUrl = wizardBatchImages[0];
+        renderWizardPreview();
+        renderBatchThumbs();
+        document.getElementById('batchWizardBtn').style.display = 'inline-block';
+        setWizardStatus(`${wizardBatchImages.length}/${files.length} screenshotova učitano. Spreman za batch OCR.`);
       }
     };
     reader.readAsDataURL(file);
@@ -3565,9 +3673,10 @@ function renderBatchThumbs() {
 }
 
 async function runBatchAiWizard() {
+  if (aiCallInProgress) { showToast('AI poziv u tijeku...'); return; }
   const providerKey = document.getElementById('wizardProvider').value;
   const model = document.getElementById('wizardModel').value;
-  const apiKey = localStorage.getItem(AI_PROVIDERS[providerKey].keyName);
+  const apiKey = getApiKey(providerKey);
 
   if (!apiKey) { showToast(`Unesi ${AI_PROVIDERS[providerKey].name} API key u AI tab`, true); return; }
   if (wizardBatchImages.length === 0) { showToast('Učitaj screenshotove', true); return; }
@@ -3583,6 +3692,8 @@ async function runBatchAiWizard() {
   let totalFilled = 0;
   const allParsed = {};
 
+  aiCallInProgress = true;
+  try {
   for (let i = 0; i < wizardBatchImages.length; i++) {
     const pct = ((i) / wizardBatchImages.length * 100).toFixed(0);
     progressBar.style.width = pct + '%';
@@ -3612,7 +3723,7 @@ Extract EVERY row visible. Use percentages as plain numbers. No markdown.`;
 
     // Rate limit pause between calls
     if (i < wizardBatchImages.length - 1) {
-      await new Promise(r => setTimeout(r, 1500));
+      await new Promise(r => setTimeout(r, CONFIG.BATCH_RATE_LIMIT_MS));
     }
   }
 
@@ -3660,6 +3771,9 @@ Extract EVERY row visible. Use percentages as plain numbers. No markdown.`;
   showToast(`Batch Wizard: ${totalFilled} polja popunjeno`);
 
   setTimeout(() => { progressEl.style.display = 'none'; }, 5000);
+  } finally {
+    aiCallInProgress = false;
+  }
 }
 
 function setWizardStatus(msg, error = false) {
@@ -3669,11 +3783,12 @@ function setWizardStatus(msg, error = false) {
 }
 
 async function runAiWizard() {
+  if (aiCallInProgress) { showToast('AI poziv u tijeku...'); return; }
   const providerKey = document.getElementById('wizardProvider').value;
   const model = document.getElementById('wizardModel').value;
   if (!wizardImageDataUrl) { showToast('Učitaj screenshot', true); return; }
 
-  const apiKey = localStorage.getItem(AI_PROVIDERS[providerKey].keyName);
+  const apiKey = getApiKey(providerKey);
   if (!apiKey) { showToast(`Unesi ${AI_PROVIDERS[providerKey].name} API key u AI tab`, true); return; }
 
   setWizardStatus('AI obrada...');
@@ -3683,6 +3798,7 @@ async function runAiWizard() {
 Example: {"Technology": {"tjedno": 2.5, "miesecno": -1.2, "tromj": 5.0, "polugod": 8.3, "godisnje": 15.2, "ytd": 12.1}}
 Extract EVERY row visible. Use percentages as plain numbers. No markdown.`;
 
+  aiCallInProgress = true;
   try {
     const response = await callAiApi(providerKey, apiKey, model, [
       { role: 'user', content: [
@@ -3733,6 +3849,8 @@ Extract EVERY row visible. Use percentages as plain numbers. No markdown.`;
   } catch(err) {
     setWizardStatus('Greška: ' + err.message, true);
     showToast('AI Wizard greška', true);
+  } finally {
+    aiCallInProgress = false;
   }
 }
 
@@ -3897,13 +4015,14 @@ ANALIZA:
 }
 
 async function sendAiMessage() {
+  if (aiCallInProgress) { showToast('AI poziv u tijeku...'); return; }
   const input = document.getElementById('aiInput');
   const msg = input.value.trim();
   if (!msg) return;
 
   const provKey = document.getElementById('aiChatProvider').value;
   const model = document.getElementById('aiChatModel').value;
-  const apiKey = localStorage.getItem(AI_PROVIDERS[provKey].keyName);
+  const apiKey = getApiKey(provKey);
 
   if (!apiKey) { showToast(`Unesi API key za ${AI_PROVIDERS[provKey].name}`, true); return; }
 
@@ -3931,11 +4050,12 @@ TRENUTNI PODACI:${context}`;
 
   const messages = [
     { role: 'system', content: systemMsg },
-    ...aiChatHistory.slice(-10)
+    ...aiChatHistory.slice(-CONFIG.MAX_CHAT_HISTORY)
   ];
 
   appendAiMsg('system', `⏳ ${AI_PROVIDERS[provKey].name} / ${model}...`);
 
+  aiCallInProgress = true;
   try {
     const response = await callAiApi(provKey, apiKey, model, messages);
     // Remove loading msg
@@ -3948,6 +4068,8 @@ TRENUTNI PODACI:${context}`;
     const msgs = document.getElementById('aiMessages');
     msgs.removeChild(msgs.lastChild);
     appendAiMsg('system', '❌ Greška: ' + err.message);
+  } finally {
+    aiCallInProgress = false;
   }
 }
 
@@ -4009,10 +4131,14 @@ async function callAiApi(providerKey, apiKey, model, messages) {
     const res = await fetch(prov.endpoint, {
       method: 'POST',
       headers: prov.buildHeaders(apiKey),
-      body: JSON.stringify(prov.buildBody(modelId, messages))
+      body: JSON.stringify(prov.buildBody(modelId, messages)),
+      signal: AbortSignal.timeout(CONFIG.AI_CALL_TIMEOUT_MS)
     });
     if (!res.ok) {
       const txt = await res.text();
+      if (res.status === 401) throw new Error(`${prov.name}: Neispravan API key`);
+      if (res.status === 429) throw new Error(`${prov.name}: Prebrzi pozivi (rate limit). Pokušaj za 30s.`);
+      if (res.status === 404) throw new Error(`${prov.name}: Model "${modelId}" ne postoji`);
       throw new Error(`${prov.name} ${res.status}: ${txt.slice(0, 250)}`);
     }
     const data = await res.json();
@@ -4038,7 +4164,8 @@ async function callGemini(apiKey, model, messages) {
       m.content.forEach(c => {
         if (c.type === 'text') parts.push({ text: c.text });
         else if (c.type === 'image_url') {
-          const base64 = c.image_url.url.split(',')[1];
+          const urlParts = c.image_url.url.split(',');
+          const base64 = urlParts.length > 1 ? urlParts[1] : urlParts[0];
           const mime = c.image_url.url.match(/data:([^;]+)/)?.[1] || 'image/png';
           parts.push({ inline_data: { mime_type: mime, data: base64 }});
         }
@@ -4050,19 +4177,25 @@ async function callGemini(apiKey, model, messages) {
   const systemMsg = messages.find(m => m.role === 'system');
   const body = {
     contents,
-    generationConfig: { temperature: 0.3, maxOutputTokens: 4096 }
+    generationConfig: { temperature: CONFIG.AI_TEMPERATURE, maxOutputTokens: CONFIG.AI_MAX_TOKENS }
   };
   if (systemMsg) body.systemInstruction = { parts: [{ text: systemMsg.content }] };
 
+  // NOTE: Google Gemini API requires the key as a query parameter — this is their API design, not ours.
+  // The key may appear in browser history and network logs. For local-only use this is acceptable.
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body)
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(60000)
   });
 
   if (!res.ok) {
     const txt = await res.text();
+    if (res.status === 401 || res.status === 403) throw new Error('Gemini: Neispravan API key');
+    if (res.status === 429) throw new Error('Gemini: Prebrzi pozivi (rate limit). Pokušaj za 30s.');
+    if (res.status === 404) throw new Error(`Gemini: Model "${model}" ne postoji`);
     throw new Error(`Gemini ${res.status}: ${txt.slice(0, 200)}`);
   }
 
@@ -4139,6 +4272,9 @@ let cdLastAnalysis = null;
 let cdCharts = {};
 let cdDisplayPeriod = 'ytd';
 
+// AI call mutual exclusion — prevents overlapping API calls
+let aiCallInProgress = false;
+
 function cdSetStatus(state, text) {
   const dot = document.getElementById('cdStatusDot');
   const txt = document.getElementById('cdStatusText');
@@ -4191,34 +4327,43 @@ function cdLoadAppData() {
 async function cdFetchFRED(seriesId) {
   const fredKey = document.getElementById('cdFredKey')?.value || localStorage.getItem('cd_fred_api_key');
 
-  // Helper: try fetching a URL with multiple CORS proxy fallbacks
-  async function tryFetch(url) {
-    // 1. Direct (works if CORS headers present)
+  // Helper: try fetching a URL directly (no third-party proxies for URLs containing API keys)
+  async function tryFetchDirect(url) {
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
+      const res = await fetch(url, { signal: AbortSignal.timeout(CONFIG.FRED_DIRECT_TIMEOUT_MS) });
       if (res.ok) return res;
-    } catch(e) {}
+    } catch(e) { console.warn('FRED direct fetch failed:', e.message); }
+    return null;
+  }
+
+  // Helper: try fetching via CORS proxies (only for keyless/public URLs)
+  async function tryFetchWithProxy(url) {
+    // 1. Direct
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(CONFIG.FRED_DIRECT_TIMEOUT_MS) });
+      if (res.ok) return res;
+    } catch(e) { console.warn('FRED direct fetch failed:', e.message); }
 
     // 2. allorigins proxy
     try {
-      const res = await fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(8000) });
+      const res = await fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(CONFIG.FRED_PROXY_TIMEOUT_MS) });
       if (res.ok) return res;
-    } catch(e) {}
+    } catch(e) { console.warn('FRED allorigins proxy failed:', e.message); }
 
     // 3. corsproxy.io
     try {
-      const res = await fetch(`https://corsproxy.io/?${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(8000) });
+      const res = await fetch(`https://corsproxy.io/?${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(CONFIG.FRED_PROXY_TIMEOUT_MS) });
       if (res.ok) return res;
-    } catch(e) {}
+    } catch(e) { console.warn('FRED corsproxy failed:', e.message); }
 
     return null;
   }
 
-  // If we have an API key, use the JSON API
+  // If we have an API key, use the JSON API (direct only — never send key through proxies)
   if (fredKey) {
-    const url = `https://api.stlouisfed.org/fred/series/observations?series_id=${seriesId}&api_key=${fredKey}&file_type=json&sort_order=desc&limit=24`;
+    const url = `https://api.stlouisfed.org/fred/series/observations?series_id=${seriesId}&api_key=${fredKey}&file_type=json&sort_order=desc&limit=${CONFIG.FRED_OBSERVATION_LIMIT}`;
     try {
-      const res = await tryFetch(url);
+      const res = await tryFetchDirect(url);
       if (res) {
         const json = await res.json();
         const data = (json.observations || [])
@@ -4233,10 +4378,10 @@ async function cdFetchFRED(seriesId) {
     }
   }
 
-  // Fallback: free CSV endpoint (no key needed)
+  // Fallback: free CSV endpoint (no key needed — proxies safe to use here)
   const csvUrl = `https://fred.stlouisfed.org/graph/fredgraph.csv?id=${seriesId}`;
   try {
-    const res = await tryFetch(csvUrl);
+    const res = await tryFetchWithProxy(csvUrl);
     if (res) {
       const csv = await res.text();
       const lines = csv.trim().split('\n').slice(1);
@@ -4246,7 +4391,7 @@ async function cdFetchFRED(seriesId) {
         const v = parseFloat(val);
         if (!isNaN(v)) data.push({ date, value: v });
       }
-      if (data.length > 0) return data.slice(-24);
+      if (data.length > 0) return data.slice(-CONFIG.FRED_OBSERVATION_LIMIT);
     }
   } catch(e) {
     console.warn(`FRED CSV fallback failed for ${seriesId}:`, e);
@@ -4300,7 +4445,7 @@ async function cdFetchAllData() {
     cdRenderMacroChart();
     try {
       localStorage.setItem('cd_fred_cache', JSON.stringify({ data: cdMacroData, ts: Date.now() }));
-    } catch(e) {}
+    } catch(e) { console.warn('FRED cache save failed (localStorage full?):', e.message); }
   }
 
   if (fredOk === 0) {
@@ -4887,9 +5032,10 @@ function cdRenderTrendChart() {
 
 // ─── AI ANALYSIS ───
 async function cdRunAnalysis() {
+  if (aiCallInProgress) { showToast('AI poziv u tijeku...'); return; }
   const provKey = document.getElementById('cdProvider').value;
   const model = document.getElementById('cdModel').value;
-  const apiKey = document.getElementById('cdApiKey').value || localStorage.getItem(AI_PROVIDERS[provKey]?.keyName);
+  const apiKey = document.getElementById('cdApiKey').value || getApiKey(provKey);
   if (!apiKey) { showToast('Unesi AI API key!', true); return; }
 
   // Ensure we have at least some data
@@ -4903,6 +5049,7 @@ async function cdRunAnalysis() {
   btn.disabled = true;
   btn.textContent = '⏳ Analiziram...';
   cdSetStatus('loading', 'AI analiza u tijeku...');
+  aiCallInProgress = true;
 
   // Build macro data strings
   const macroStr = CD_FRED_SERIES.map(s => {
@@ -5065,6 +5212,7 @@ Odgovori ISKLJUČIVO u JSON formatu, bez ikakvog teksta izvan JSON-a:
 
   btn.disabled = false;
   btn.textContent = '🤖 AI Analiza';
+  aiCallInProgress = false;
 }
 
 function cdDisplayResults(r) {
@@ -5092,9 +5240,9 @@ function cdDisplayResults(r) {
     for (const [key, val] of Object.entries(r.macroScores)) {
       html += `<div class="cd-signal-row">
         <div class="cd-signal-icon">${icons[key] || '📊'}</div>
-        <div class="cd-signal-name">${names[key] || key}</div>
-        <span class="cd-phase-badge ${cdPhaseBadgeClass(val.phase)}">${val.phase}</span>
-        <div class="cd-signal-text">${val.signal}</div>
+        <div class="cd-signal-name">${names[key] || escHtml(key)}</div>
+        <span class="cd-phase-badge ${cdPhaseBadgeClass(val.phase)}">${escHtml(val.phase)}</span>
+        <div class="cd-signal-text">${escHtml(val.signal)}</div>
       </div>`;
     }
     document.getElementById('cdMacroSignals').innerHTML = html;
@@ -5113,7 +5261,7 @@ function cdDisplayResults(r) {
   }
 
   if (r.keyRisks) {
-    document.getElementById('cdRisks').innerHTML = r.keyRisks.map(risk => `<li>${risk}</li>`).join('');
+    document.getElementById('cdRisks').innerHTML = r.keyRisks.map(risk => `<li>${escHtml(risk)}</li>`).join('');
   }
   if (r.summary) {
     document.getElementById('cdSummary').textContent = r.summary;
@@ -5402,7 +5550,7 @@ function cdSaveHistory(result) {
     convergence: result.convergence,
     summary: result.summary
   });
-  if (hist.length > 10) hist = hist.slice(0, 10);
+  if (hist.length > CONFIG.CYCLE_HISTORY_LIMIT) hist = hist.slice(0, CONFIG.CYCLE_HISTORY_LIMIT);
   localStorage.setItem(CD_STORAGE_KEY, JSON.stringify(hist));
   cdRenderHistory();
 }
@@ -5411,7 +5559,7 @@ function cdRenderHistory() {
   const el = document.getElementById('cdHistoryList');
   if (!el) return;
   let hist = [];
-  try { hist = JSON.parse(localStorage.getItem(CD_STORAGE_KEY)) || []; } catch(e) {}
+  try { hist = JSON.parse(localStorage.getItem(CD_STORAGE_KEY)) || []; } catch(e) { console.warn('cdRenderHistory parse error:', e.message); }
   if (hist.length === 0) {
     el.innerHTML = '<div class="empty-state">Nema prethodnih analiza</div>';
     return;
@@ -5419,17 +5567,17 @@ function cdRenderHistory() {
   el.innerHTML = hist.map((h, i) => {
     const convClass = h.convergence === 'aligned' ? 'cd-conv-aligned' : h.convergence === 'divergent' ? 'cd-conv-divergent' : 'cd-conv-mixed';
     return `<div class="cd-history-item" onclick="cdShowHistoryDetail(${i})">
-      <span style="color:var(--amber)">${h.date}</span>
-      <span>MKT: ${h.marketPhase || '—'} (${h.marketConf || '?'}%)</span>
-      <span>ECON: ${h.econPhase || '—'} (${h.econConf || '?'}%)</span>
-      <span class="cd-convergence ${convClass}" style="font-size:10px;padding:2px 8px">${(h.convergence||'—').toUpperCase()}</span>
+      <span style="color:var(--amber)">${escHtml(h.date)}</span>
+      <span>MKT: ${escHtml(h.marketPhase || '—')} (${escHtml(h.marketConf || '?')}%)</span>
+      <span>ECON: ${escHtml(h.econPhase || '—')} (${escHtml(h.econConf || '?')}%)</span>
+      <span class="cd-convergence ${convClass}" style="font-size:10px;padding:2px 8px">${escHtml((h.convergence||'—').toUpperCase())}</span>
     </div>`;
   }).join('');
 }
 
 function cdShowHistoryDetail(idx) {
   let hist = [];
-  try { hist = JSON.parse(localStorage.getItem(CD_STORAGE_KEY)) || []; } catch(e) {}
+  try { hist = JSON.parse(localStorage.getItem(CD_STORAGE_KEY)) || []; } catch(e) { console.warn('cdShowHistoryDetail parse error:', e.message); }
   const h = hist[idx];
   if (!h) return;
   showToast(`${h.date}: ${h.summary || 'Bez sažetka'}`, false);
@@ -5461,20 +5609,20 @@ function initCycleDetectorTab() {
   // Populate provider dropdown only once
   if (provSelect.options.length === 0) {
     for (const [key, prov] of Object.entries(AI_PROVIDERS)) {
-      provSelect.innerHTML += `<option value="${key}">${prov.name}</option>`;
+      provSelect.innerHTML += `<option value="${escHtml(key)}">${escHtml(prov.name)}</option>`;
     }
   }
   cdUpdateModel();
 
   // Load saved keys
-  const savedKey = localStorage.getItem(AI_PROVIDERS[provSelect.value]?.keyName);
+  const savedKey = getApiKey(provSelect.value);
   if (savedKey && keyInput) keyInput.value = savedKey;
   const savedFredKey = localStorage.getItem('cd_fred_api_key');
   if (savedFredKey && fredKeyInput) fredKeyInput.value = savedFredKey;
 
   provSelect.onchange = () => {
     cdUpdateModel();
-    const k = localStorage.getItem(AI_PROVIDERS[provSelect.value]?.keyName);
+    const k = getApiKey(provSelect.value);
     if (keyInput) keyInput.value = k || '';
   };
 
@@ -5492,7 +5640,7 @@ function initCycleDetectorTab() {
   let hasFreshCache = false;
   try {
     const cache = JSON.parse(localStorage.getItem('cd_fred_cache'));
-    if (cache && cache.ts && Date.now() - cache.ts < 3600000 * 4) {
+    if (cache && cache.ts && Date.now() - cache.ts < CONFIG.FRED_CACHE_TTL_MS) {
       cdMacroData = cache.data || {};
       hasFreshCache = Object.keys(cdMacroData).length > 0;
       if (hasFreshCache) {
@@ -5501,7 +5649,7 @@ function initCycleDetectorTab() {
         cdRenderStovallChecks();
       }
     }
-  } catch(e) {}
+  } catch(e) { console.warn('FRED cache load error:', e.message); }
 
   // Auto-fetch FRED if no fresh cache — runs on first tab open
   if (!hasFreshCache && !cdInitDone) {
